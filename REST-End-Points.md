@@ -92,8 +92,8 @@
 ## Chef
 **GET /api/v1/chefs** - Returns all the chefs(populated with example data) :
 
-    [
-        {
+    {
+        "chefs" : [{
             "id" : 1,
             "name" : "Chef Tabrez",
             "email" : "cheftabrez@gmail.com",
@@ -106,8 +106,8 @@
             "email" : "chefsher@gmail.com",
             "rating" : 4.6,
             "address" : "Near Indiranagar Metro station, Bangalore - Karnataka"
-        }
-    ]
+        }]
+    }
 
 **GET /api/v1/chefs/chef_id/{chef_id}** - Returns the chefs bearing the {chef_id} along with his menus(populated with example data) :
 
