@@ -101,13 +101,13 @@
                 name: "Shikampur Kebabs"
             },
             {
-                id: 1,
+                id: 2,
                 menu_id: 1,
                 menu_items_category_id: 2,
                 name: "Mutton Dum Fusion Biryani"
             },
             {
-                id: 1,
+                id: 3,
                 menu_id: 1,
                 menu_items_category_id: 3,
                 name: "Shahi Sheer Kurma"
