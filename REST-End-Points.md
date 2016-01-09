@@ -50,8 +50,5 @@
                 menu_items_category_id: 3,
                 name: "Shahi Sheer Kurma"
             }]
-        },
-        {
-        
         }]
     }
