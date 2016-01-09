@@ -1,31 +1,32 @@
-### User
+# Model Migrations
+#### User
 rails generate model user name image address
 
-### Chef
+#### Chef
 rails generate model chef name email rating:float address
 
-### Review
+#### Review
 rails generate model review description rating:float
 
-### Menu
-rails generate model menu chef_id:integer name 
+#### Menu
+rails generate model menu chef_id:integer name max_capacity:integer min_capacity:integer
 
-### MenuItems
+#### MenuItems
 rails generate model menu_item menu_id:integer name menu_items_category_id:integer
 
-### MenuItemscategory
+#### MenuItemscategory
 rails generate model menu_items_category name
 
-### Cuisine
+#### Cuisine
 rails generate model cuisine name description
 
-### EventCuisine
+#### EventCuisine
 rails generate model event_cuisine menu_id:integer cuisine_id:integer
 
-### Booking
+#### Booking
 rails generate model booking menu_id user_id
 
-### Price
+#### Price
 rails generate model price menu_id json_for_chef_and_customer_price??
 
 
