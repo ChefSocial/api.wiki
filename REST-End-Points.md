@@ -1,3 +1,65 @@
+## Menu
+**GET /api/v1/menus** - Returns all the menus(populated with example data):
+
+    [
+        {
+            id: 1,
+            chef_id: 1,
+            name: "Mughlai Cuisine - Chef Tabrez",
+            max_capacity: 16,
+            min_capacity: 4,
+            menu_items: [{
+                id: 1,
+                menu_id: 1,
+                menu_items_category_id: 1,
+                name: "Shikampur Kebabs"
+            },
+            {
+                id: 2,
+                menu_id: 1,
+                menu_items_category_id: 2,
+                name: "Mutton Dum Fusion Biryani"
+            },
+            {
+                id: 3,
+                menu_id: 1,
+                menu_items_category_id: 3,
+                name: "Shahi Sheer Kurma"
+            }]
+        },
+        {
+            id: 2,
+            chef_id: 2,
+            name: "Chocolaty Bites By Sher E Diwan",
+            max_capacity: 20,
+            min_capacity: 4,
+            menu_items: [{
+                id: 4,
+                menu_id: 2,
+                menu_items_category_id: 4,
+                name: "Molded white chocolate with Nutella filling"
+            },
+            {
+                id: 5,
+                menu_id: 2,
+                menu_items_category_id: 4,
+                name: "Molded milk chocolate with caramel filling"
+            },
+            {
+                id: 6,
+                menu_id: 2,
+                menu_items_category_id: 4,
+                name: "Molded dark chocolate with mint"
+            },
+            {
+                id: 7,
+                menu_id: 2,
+                menu_items_category_id: 4,
+                name: "Covered dark chocolate with marzipan & bounty"
+            }]
+        }
+    ]
+
 ## Chef
 **GET /api/v1/chefs** - Returns all the chefs(populated with example data):
 
