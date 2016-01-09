@@ -1,5 +1,5 @@
 ## Menu
-**GET /api/v1/menus** - Returns all the menus(populated with example data):
+**GET /api/v1/menus** - Returns all the menus and their details(populated with example data):
 
     [
         {
@@ -59,6 +59,35 @@
             }]
         }
     ]
+
+**GET /api/v1/menus/menu_id/{menu_id}** - Returns the menus with {menu_id} along with it's details(populated with example data):
+
+    {    
+        id: 1,
+        chef_id: 1,
+        name: "Mughlai Cuisine - Chef Tabrez",
+        max_capacity: 16,
+        min_capacity: 4,
+        menu_items: [{
+            id: 1,
+            menu_id: 1,
+            menu_items_category_id: 1,
+            name: "Shikampur Kebabs"
+        },
+        {
+            id: 2,
+            menu_id: 1,
+            menu_items_category_id: 2,
+            name: "Mutton Dum Fusion Biryani"
+        },
+        {
+            id: 3,
+            menu_id: 1,
+            menu_items_category_id: 3,
+            name: "Shahi Sheer Kurma"
+        }]
+    }
+
 
 ## Chef
 **GET /api/v1/chefs** - Returns all the chefs(populated with example data):
