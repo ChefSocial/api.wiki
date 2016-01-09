@@ -4,6 +4,9 @@ rails generate model user name image address
 ### Chef
 rails generate model chef name email rating:float address
 
+### Review
+rails generate model review description rating:float
+
 ### Menu
 rails generate model menu chef_id:integer name 
 
@@ -31,6 +34,11 @@ rails generate model price menu_id json_for_chef_and_customer_price??
 
     has_many :menus
     has_many :bookings, through: :menus
+    has_many :reviews 
+
+**Review.rb**
+
+    belongs_to :chef
 
 **Menu.rb**
 
