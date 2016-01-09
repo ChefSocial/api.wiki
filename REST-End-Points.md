@@ -21,11 +21,11 @@
 **GET /api/v1/chefs/chef_id/{chef_id}** - Returns the chefs bearing the {chef_id} along with his menus(populated with example data):
 
     {
-        id: 2,
-        name: "Chef Sher",
-        email: "chefsher@gmail.com",
-        rating: 4.6,
-        address: "Near Indiranagar Metro station, Bangalore - Karnataka"
+        id: 1,
+        name: "Chef Tabrez",
+        email: "cheftabrez@gmail.com",
+        rating: 4.2,
+        address: "Pearl Nacre Apartments, Boopasandra, Bangalore - Karnataka"
         menus: [{
             id: 1,
             chef_id: 2,
