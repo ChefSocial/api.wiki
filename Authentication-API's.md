@@ -16,6 +16,8 @@
             "confirm_success_url":"http:localhost:3000"
         }
 
+    Optional parameters in the sign_up form can be configured using reference - https://github.com/plataformatec/devise#strong-parameters
+
 2. **POST - http://localhost:3000/auth/sign_in** - If email is not confirmed
 
     Request Header should specify ContentType: Application/json
