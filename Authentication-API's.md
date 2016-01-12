@@ -45,7 +45,7 @@
             "password" : "password-here",
         }
 
-    Response: The whole user object is passed
+    Response: The whole user object is returned.
 
         {
             "data": {
