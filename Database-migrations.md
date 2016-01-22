@@ -35,6 +35,10 @@
 
     rails generate model booking menu_id user_id
 
+#### Migration for authentication token
+
+    rails generate migration add_auth_token_to_users
+
 #### Price
 
     rails generate model price menu_id json_for_chef_and_customer_price??
